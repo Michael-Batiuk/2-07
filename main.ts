@@ -1,8 +1,17 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
- * Created by: XXX
- * Created on: Sep 2020
- * This program ...
+ * Created by: Michael Batiuk
+ * Created on: Sep 2025
+ * This program Shows Number Of Cookies
 */
 
-basic.showString('Hello, World!')
+let numberOfCookies: number = 0
+basic.clearScreen()
+basic.showIcon(IconNames.Happy)
+
+//Shows Nuber Of Cookies
+
+input.onButtonPressed(Button.A, function () {
+    numberOfCookies = (numberOfCookies + 1)
+    basic.showString('' + (numberOfCookies). toString())
+})
